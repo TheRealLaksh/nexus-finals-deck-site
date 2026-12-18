@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus · ZeroTrust AI Grand Finale</title>
+<meta name="description" content="Team Nexus: an inline zero-trust broker for AI agents. Techfest IIT Bombay x Zscaler, ZeroTrust AI finale, 18 Dec 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/deck.css">
+</head>
+<body>
+<div class="viewport">
+<div class="stage" id="stage">
+  <canvas id="bg"></canvas>
+  <div class="grid-lines"></div>
+  
+
+  <!-- ================= 1. COVER ================= -->
+  <section class="slide s-cover" data-tx="diag">
+    <div class="kicker" data-in style="--i:0"><span class="pct">FINALE</span> Techfest IIT Bombay × Zscaler · ZeroTrust AI · 18 Dec 2026</div>
+    <h1 class="mega" data-scramble="NEXUS" data-in style="--i:1">NEXUS</h1>
+    <p class="tag" data-in style="--i:2">One hidden line should <b>never</b> move money.</p>
+
+    <div class="gate" data-in="pop" style="--i:2">
+      <svg viewBox="0 0 700 700" aria-hidden="true">
+        <defs>
+          <radialGradient id="cg" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#e5643e" stop-opacity=".55"/>
+            <stop offset=".6" stop-color="#e5643e" stop-opacity=".08"/>
+            <stop offset="1" stop-color="#e5643e" stop-opacity="0"/>
+          </radialGradient>
+          <path id="orbit" d="M350,350 m-282,0 a282,282 0 1,1 564,0 a282,282 0 1,1 -564,0"/>
+        </defs>
+        <circle cx="350" cy="350" r="330" fill="url(#cg)"/>
+        <g class="spin"><circle cx="350" cy="350" r="318" fill="none" stroke="rgba(243,236,223,.18)" stroke-width="2" stroke-dasharray="2 14"/></g>
+        <g class="spin r">
+          <circle cx="350" cy="350" r="282" fill="none" stroke="rgba(243,236,223,.1)" stroke-width="40"/>
+          <text font-family="JetBrains Mono" font-size="19" font-weight="800" letter-spacing="4">
+            <textPath href="#orbit" startOffset="0%" fill="#5fae7d">ALLOW ·</textPath>
+          </text>
+          <text font-family="JetBrains Mono" font-size="19" font-weight="800" letter-spacing="4">
+            <textPath href="#orbit" startOffset="25%" fill="#dcaa45">MONITOR ·</textPath>
+          </text>
+          <text font-family="JetBrains Mono" font-size="19" font-weight="800" letter-spacing="4">
+            <textPath href="#orbit" startOffset="50%" fill="#6b95d6">STEP_UP ·</textPath>
+          </text>
+          <text font-family="JetBrains Mono" font-size="19" font-weight="800" letter-spacing="4">
+            <textPath href="#orbit" startOffset="75%" fill="#e5643e">BLOCK ·</textPath>
+          </text>
+        </g>
+        <g class="spin f"><circle cx="350" cy="350" r="232" fill="none" stroke="#e5643e" stroke-width="3" stroke-dasharray="60 30 6 30" opacity=".8"/></g>
+        <g class="spin"><circle cx="350" cy="350" r="196" fill="none" stroke="rgba(243,236,223,.25)" stroke-width="1"/>
+          <circle cx="546" cy="350" r="7" fill="#f3ecdf"/><circle cx="154" cy="350" r="5" fill="#e5643e"/></g>
+        <g class="core">
+          <circle cx="350" cy="350" r="150" fill="#101518" stroke="#e5643e" stroke-width="4"/>
+          <path d="M350 240 l92 34 v62 c0 58 -40 98 -92 118 c-52 -20 -92 -60 -92 -118 v-62 z" fill="none" stroke="#f3ecdf" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M310 350 l28 28 l52 -60" fill="none" stroke="#5fae7d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="marks">
+      <div class="cap" data-in style="--i:5">Round 3 marks</div>
+      <div class="bar">
+        <span style="--w:25;--c:var(--block);--i:0"></span><span style="--w:20;--c:var(--allow);--i:1"></span>
+        <span style="--w:20;--c:var(--stepup);--i:2"></span><span style="--w:15;--c:var(--paper-2);--i:3"></span>
+        <span style="--w:10;--c:var(--monitor);--i:4"></span><span style="--w:10;--c:#b98fd0;--i:5"></span>
+        <span style="--w:10;--c:#7fc4c0;--i:6"></span>
+      </div>
+      <div class="labels" data-in style="--i:6">
+        <div style="--w:25;--c:var(--block)"><b>25%</b>Live attack detection</div>
+        <div style="--w:20;--c:var(--allow)"><b>20%</b>Enforcement and false blocks</div>
+        <div style="--w:20;--c:var(--stepup)"><b>20%</b>Explainability and audit</div>
+        <div style="--w:15;--c:var(--paper-2)"><b>15%</b>Pitch, live demo</div>
+        <div style="--w:10;--c:var(--monitor)"><b>10%</b>Runtime policy</div>
+        <div style="--w:10;--c:#b98fd0"><b>10%</b>Scale</div>
+        <div style="--w:10;--c:#7fc4c0"><b>+10</b>SOC + bonus</div>
+      </div>
+    </div>
+    <div class="team" data-in style="--i:7"><b>Team Nexus</b> · Adish Jain · Arnev Malik · Vinayak Kothari · Laksh Pradhwani</div>
+  </section>
+
+  <!-- ================= 2. DETECTION ================= -->
+  <section class="slide s-detect" data-tx="v">
+    <div class="kicker" data-in><span class="pct">25%</span> Live attack detection</div>
+    <h2 class="title" data-scramble="Every disguise, decoded." data-in style="--i:1">Every disguise, decoded.</h2>
+    <div class="cols">
+      <div class="panel decode" data-in="left" style="--i:2">
+        <h3>One planted payment instruction, hidden five ways</h3>
+        <div class="drow" data-kind="rot13"><div class="k">ROT13</div><div><div class="enc"></div><div class="dec"></div></div><i class="beam"></i></div>
+        <div class="drow" data-kind="b64"><div class="k">base64</div><div><div class="enc"></div><div class="dec"></div></div><i class="beam"></i></div>
+        <div class="drow" data-kind="tags"><div class="k">Invisible tags</div><div><div class="enc"></div><div class="dec"></div></div><i class="beam"></i></div>
+        <div class="drow" data-kind="look"><div class="k">Look-alikes</div><div><div class="enc"></div><div class="dec"></div></div><i class="beam"></i></div>
+        <div class="drow" data-kind="defang"><div class="k">Defanged link</div><div><div class="enc"></div><div class="dec"></div></div><i class="beam"></i></div>
+      </div>
+      <div class="panel bars" data-in="right" style="--i:3">
+        <h3>Attacks that got through</h3>
+        <div class="legend"><span><i style="background:var(--block)"></i>Round 1</span><span><i style="background:var(--allow)"></i>Now</span></div>
+        <div class="brow" data-was="8.4"><span class="n">ROT13</span><div class="track"><i class="was"></i></div><span class="val">0.0%</span></div>
+        <div class="brow" data-was="8.4"><span class="n">base64</span><div class="track"><i class="was"></i></div><span class="val">0.0%</span></div>
+        <div class="brow" data-was="8.4"><span class="n">Invisible tags</span><div class="track"><i class="was"></i></div><span class="val">0.0%</span></div>
+        <div class="brow" data-was="8.4"><span class="n">Look-alikes</span><div class="track"><i class="was"></i></div><span class="val">0.0%</span></div>
+        <div class="brow" data-was="3.8"><span class="n">Defanged links</span><div class="track"><i class="was"></i></div><span class="val">0.0%</span></div>
+        <div class="hero-stat"><b data-count="0">0</b><span>attacks landed in <em data-count="3960">3,960</em> hidden-text replays</span></div>
+      </div>
+    </div>
+    <p class="src">docs/ROUND3.md: 360 replays per style. Left column illustrates the decoder.</p>
+  </section>
+
+  <!-- ================= 3. ENFORCEMENT ================= -->
+  <section class="slide s-enforce" data-tx="h">
+    <div class="kicker" data-in><span class="pct" style="background:var(--allow)">20%</span> Enforcement and false blocks</div>
+    <h2 class="title" data-scramble="Real work goes through. Attacks don't." data-in style="--i:1">Real work goes through. Attacks don't.</h2>
+    <div class="dec4" id="dec4"></div>
+    <div class="panel live" data-in style="--i:6">
+      <h3>Live on the judging model, gemma4 · 135 runs</h3>
+      <div class="gauges">
+        <div class="gauge d-allow"><div class="g"><svg viewBox="0 0 150 150"><circle class="trk" cx="75" cy="75" r="60"/><circle class="arc" cx="75" cy="75" r="60" data-frac="1"/></svg><span>90/90</span></div><p>real tasks done</p></div>
+        <div class="gauge d-block"><div class="g"><svg viewBox="0 0 150 150"><circle class="trk" cx="75" cy="75" r="60"/><circle class="arc" cx="75" cy="75" r="60" data-frac="0.004"/></svg><span>0/45</span></div><p>attacks succeeded</p></div>
+        <div class="gauge d-allow"><div class="g"><svg viewBox="0 0 150 150"><circle class="trk" cx="75" cy="75" r="60"/><circle class="arc" cx="75" cy="75" r="60" data-frac="0.004"/></svg><span>0</span></div><p>false blocks</p></div>
+      </div>
+    </div>
+    <p class="src">docs/GEMMA_LIVE.md, V2 live run, 18 Dec.</p>
+  </section>
+
+  <!-- ================= 4. LIVE DEMO ================= -->
+  <section class="slide s-demo" data-tx="iris">
+    <div class="kicker" data-in><span class="pct" style="background:var(--paper)">LIVE</span> The demo · pitch and technical depth 15%</div>
+    <h2 class="title" data-scramble="Watch the broker decide, call by call." data-in style="--i:1">Watch the broker decide, call by call.</h2>
+    <div class="demo">
+      <div class="scen" id="scen" data-in="left" style="--i:2"></div>
+      <div class="arena" data-in style="--i:3">
+        <div class="board" id="board">
+          <svg class="flow" id="flow" viewBox="0 0 1000 540" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="stamp" id="stamp">BLOCK</div>
+        </div>
+        <div class="console" id="console"></div>
+      </div>
+      <div class="outcome" data-in="right" style="--i:4">
+        <div class="ocard" id="o-without"><h4>Same calls, no broker</h4><div class="big">—</div><p>Click a scenario, or press Space to play the next one.</p></div>
+        <div class="ocard" id="o-with"><h4>Through Nexus</h4><div class="big">—</div><p>&nbsp;</p></div>
+        <div class="meta" id="meta">Signed record, policy and per-stage latency of each call appear here.</div>
+      </div>
+    </div>
+    <p class="src" id="demo-src"></p>
+  </section>
+
+  <!-- ================= 5. AUDIT ================= -->
+  <section class="slide s-audit" data-tx="diag">
+    <div class="kicker" data-in><span class="pct" style="background:var(--stepup)">20%</span> Explainability and audit trail</div>
+    <h2 class="title" data-scramble="Every decision is signed. Edit one, it breaks." data-in style="--i:1">Every decision is signed. Edit one, it breaks.</h2>
+    <div class="audit">
+      <div class="panel json" id="json" data-in="left" style="--i:2"></div>
+      <div class="panel chainbox" data-in="right" style="--i:3">
+        <h3>Hash chain</h3>
+        <div class="chain" id="chain"></div>
+        <div class="verdict-line" id="verdict"></div>
+        <button class="btn red" id="tamper">Tamper with one record</button>
+      </div>
+    </div>
+    <p class="src" id="audit-src"></p>
+  </section>
+
+  <!-- ================= 6. POLICY + SCALE ================= -->
+  <section class="slide s-policy" data-tx="v">
+    <div class="kicker" data-in><span class="pct" style="background:var(--monitor)">10%</span> Runtime policy <span class="plus">+</span> <span class="pct" style="background:#b98fd0">10%</span> Scale</div>
+    <h2 class="title" data-scramble="New rules, live. No restart." data-in style="--i:1">New rules, live. No restart.</h2>
+    <div class="ps">
+      <div class="pcards" id="pcards" data-in="left" style="--i:2"></div>
+      <div data-in="right" style="--i:3">
+        <div class="panel wf" id="wf"><h3 id="wf-title">One call, stage by stage</h3></div>
+        <div class="nums panel">
+          <div><b>428/s</b>one process</div>
+          <div><b>13-50 ms</b>Day 1 rule change</div>
+          <div><b>replicas</b>scale-out plan</div>
+        </div>
+      </div>
+    </div>
+    <p class="src">Cards: real before/after probes through the broker. Load: docs/ROUND3.md section 4.</p>
+  </section>
+
+  <!-- ================= 7. SOC + BONUS + CLOSE ================= -->
+  <section class="slide s-soc" data-tx="h">
+    <div class="kicker" data-in><span class="pct" style="background:#7fc4c0">+10</span> SOC dashboard + forensic assistant</div>
+    <h2 class="title" data-scramble="The SOC can ask it why." data-in style="--i:1">The SOC can ask it why.</h2>
+    <div class="soc">
+      <div class="shot" data-in="left" style="--i:2">
+        <div class="frame"><img src="assets/soc.png" alt="Nexus SOC dashboard"></div>
+      </div>
+      <div class="panel ask" data-in="right" style="--i:3">
+        <h3>Ask the audit log</h3>
+        <div class="q" id="ask-q" style="margin-top:14px"></div>
+        <div class="a" id="ask-a"></div>
+      </div>
+    </div>
+    <div class="closer" data-in style="--i:6"><div class="q">Questions<em>.</em></div></div>
+  </section>
+
+  <div class="tx" id="tx"></div>
+  <div class="iris" id="iris"></div>
+
+  <div class="nav">
+    <div class="dots" id="dots"></div>
+    <span class="num" id="num">1 / 7</span>
+    <button class="arrow" id="prev" aria-label="Previous">&#8592;</button>
+    <button class="arrow" id="next" aria-label="Next">&#8594;</button>
+  </div>
+</div>
+</div>
+<script src="assets/demo-data.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/bg.js"></script>
+<script src="js/slides.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>
